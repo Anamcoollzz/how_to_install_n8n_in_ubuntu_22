@@ -21,3 +21,5 @@ n8n
 ```
 
 Tinggal akses url anda: http://ip-vps:5678
+
+Subscribe my channel for more education: https://www.youtube.com/@anamtechno
